@@ -1,4 +1,4 @@
-namespace core;
+namespace publish_toc_core;
 
 import std;
 

@@ -1,7 +1,7 @@
 namespace publish_toc;
 
 import std;
-import .internal.core;
+import .internal.publish_toc_core;
 
 struct TocResult {
     ok:          bool = false,
@@ -24,7 +24,7 @@ fn build_contents(levels: const i64[:], pages: const i64[:], n: i64) -> TocResul
     }
     var max_d: i64 = 0;
     for i in 0..n {
-        if !core::valid_level(levels[i]) || pages[i] <= 0 {
+        if !publish_toc_core::valid_level(levels[i]) || pages[i] <= 0 {
             return TocResult { ok: false, rc: 2, .. };
         }
         if i > 0 && pages[i] < pages[i - 1] {
