@@ -1,6 +1,6 @@
 # k-publish-toc
 
-K1950 · 目录页生成 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1950 · 目录页生成 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 出版物目录页 (TOC) 生成与结构校验器，验证标题层级 (1..6) 合法且页码单调非递减，拒绝倒退页码或非法层级。
 
@@ -11,7 +11,7 @@ K1950 · 目录页生成 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import publish_toc;`：
 
 ```sh
-k add kense-labs/k-publish-toc --version "^0.1.0"
+k add kense-labs/k-publish-toc --version "^0.1.1"
 k lock
 k audit
 ```
