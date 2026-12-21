@@ -11,14 +11,14 @@ struct TocResult {
     last_page:   i64  = 0,
 }
 
-fn toc_diagnostic(rc: i64) -> const u8[:] {
+inline fn toc_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "empty_toc_entries"; }
     if rc == 2 { return "invalid_heading_level_or_page"; }
     return "non_monotonic_toc_page_numbers";
 }
 
-fn build_contents(levels: const i64[:], pages: const i64[:], n: i64) -> TocResult {
+inline fn build_contents(levels: const i64[:], pages: const i64[:], n: i64) -> TocResult {
     if n <= 0 || n > 16 || n > levels.len || n > pages.len {
         return TocResult { ok: false, rc: 1, .. };
     }
